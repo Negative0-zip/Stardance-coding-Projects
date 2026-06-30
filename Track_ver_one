@@ -1,0 +1,40 @@
+"""Make a Python program that starts with a title 
+asks the user for their name."""
+#from time import sleep, time
+
+
+print("THIS IS YOUR LIFE QUEST TRACKER")
+name = input("What's your name? ")
+print(f"Hello, {name}! Welcome to your life quest tracker.")
+#sleep(2)
+print(f"Alright, {name}, let's get started on your life quest!")
+first_quest = input("What is your first quest? ")
+print(f"Great! Your first quest is: {first_quest}")
+#sleep(2)
+goal_name = input("name your goal:")
+Goal_Category = input("What is the category of your goal? (e.g., creative, physical, collective, musical): ")
+print(f"Okay {name}, Goal '{goal_name}' has been categorized as '{Goal_Category}'.")
+
+
+"------------------------------"
+"""next goal of mine: 
+1. make the terminal ask what the goal involes : 
+     here are some examples: is out quest: creative, physical?, collective, musical?
+
+2. let the user chose or input their goal type
+
+3. make the terminal ask: what is the first step to achieve this goal?
+     let the user input their first step
+
+4. make the terminal ask: what is the deadline for their first step
+         let the user input their deadline
+5. let the computer log the goal type as 
+: *goal type1" like: "Physical goal tpe 1" 
+so the next physical goal is "Physical goal tpe 2"""
+
+"""
+To learn that i wll need learn about:
+Conditionals 
+lists 
+dictonariies 
+built in functions"""
